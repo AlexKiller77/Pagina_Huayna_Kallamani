@@ -1,0 +1,19 @@
+HUAYNA KALLAMI — LAS TRES AGUAS DE PUCARANI
+Estudiante: Callisaya Coca Limbert Alex
+Mención: Desarrollo de Software
+
+INSTRUCCIONES
+1. Extraer el ZIP completo.
+2. Abrir la carpeta extraída en Visual Studio Code (Archivo > Abrir carpeta).
+3. Abrir index.html en el navegador. También puedes usar la extensión Live Server.
+No se requiere npm ni una base de datos. Todo funciona con HTML, CSS y JavaScript.
+Para publicar en GitHub Pages, subir los archivos y la carpeta assets conservando su estructura.
+
+ARCHIVOS
+index.html: estructura y contenido de la página.
+styles.css: diseño, colores y adaptación a móviles.
+content.js: datos narrativos, guion y storyboard.
+app.js: lógica de las interacciones y el prototipo.
+assets/: video, subtítulos, imágenes y evidencia IA.
+
+El prototipo utiliza datos simulados, sin conexión meteorológica.

@@ -1,0 +1,95 @@
+1
+00:00:00,120 --> 00:00:04,840
+En Pucarani, el cerro Huayna Kallami
+guarda una antigua tradición.
+
+2
+00:00:05,120 --> 00:00:09,034
+En tiempo de siembra, las familias esperan la lluvia.
+
+3
+00:00:10,120 --> 00:00:14,274
+Cuando no llueve, la tierra
+se seca y preocupa a todos.
+
+4
+00:00:15,120 --> 00:00:19,682
+La comunidad recurre a los yatiris,
+conocedores de la tradición.
+
+5
+00:00:20,120 --> 00:00:23,554
+Ellos suben al cerro en busca de agua cristalina.
+
+6
+00:00:25,120 --> 00:00:29,154
+En lo alto de Huayna Kallami
+existe una pequeña laguna.
+
+7
+00:00:30,120 --> 00:00:34,490
+Allí, los yatiris observan y
+eligen el agua con cuidado.
+
+8
+00:00:35,120 --> 00:00:39,034
+Según el relato, existen tres clases de agua.
+
+9
+00:00:40,120 --> 00:00:44,826
+Jallu uma, agua de lluvia: es la
+que buscan para los sembradíos.
+
+10
+00:00:46,120 --> 00:00:51,762
+Chhijchi uma es agua de granizo; al
+regarla, según la tradición, graniza.
+
+11
+00:00:52,120 --> 00:00:56,658
+Juyphi uma es agua de helada;
+al regarla, comienza a helar.
+
+12
+00:00:58,120 --> 00:01:02,202
+Con el jallu uma, los yatiris regresan a los campos.
+
+13
+00:01:03,120 --> 00:01:07,826
+Esparcen el agua sobre los sembradíos,
+imitando la caída de la lluvia.
+
+14
+00:01:09,120 --> 00:01:13,682
+Según la tradición oral, la
+lluvia llega gracias a este acto.
+
+15
+00:01:15,120 --> 00:01:19,778
+Así, el relato expresa el vínculo
+entre comunidad y naturaleza.
+
+16
+00:01:20,120 --> 00:01:26,170
+Hoy, los agricultores aún necesitan anticiparse
+a la lluvia, el granizo y las heladas.
+
+17
+00:01:27,120 --> 00:01:34,082
+Proponemos Kallami Alerta: una aplicación donde el
+agricultor selecciona su ubicación y consulta el pronóstico.
+
+18
+00:01:35,120 --> 00:01:42,154
+El sistema analizaría datos meteorológicos y mostraría
+alertas de riesgo para facilitar decisiones a tiempo.
+
+19
+00:01:43,120 --> 00:01:48,834
+Con esa información, las familias pueden
+preparar medidas de protección para sus cultivos.
+
+20
+00:01:50,120 --> 00:01:55,370
+La tecnología complementa el conocimiento
+ancestral sin reemplazar su valor cultural.
